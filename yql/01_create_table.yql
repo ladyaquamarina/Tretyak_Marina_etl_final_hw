@@ -1,0 +1,20 @@
+-- ============================================================
+-- Скрипт 1: Создание таблицы transactions_v2 в YDB
+-- Выполняется через YDB Web SQL Console или ydb CLI
+-- ============================================================
+
+CREATE TABLE `transactions_v2`
+(
+    call_id          Utf8,           -- Уникальный идентификатор звонка
+    call_time        Utf8,           -- Дата и время звонка (ISO 8601)
+    client_id        Utf8,           -- Идентификатор клиента
+    region_code      Utf8,           -- Код региона (напр. DE-HE)
+    campaign_type    Utf8,           -- Тип кампании
+    call_status      Utf8,           -- Статус звонка
+    client_response  Utf8,           -- Ответ клиента
+    duration_sec     Int32,          -- Длительность звонка в секундах
+    follow_up_required Bool,         -- Требуется ли повторный звонок
+    PRIMARY KEY (call_id)
+);
+
+COMMIT;

@@ -1,0 +1,20 @@
+-- ============================================================
+-- Скрипт 2: Вставка тестовых данных (sample - 10 строк)
+-- Для проверки структуры таблицы перед массовой загрузкой
+-- ============================================================
+
+REPLACE INTO `transactions_v2`
+    (call_id, call_time, client_id, region_code, campaign_type, call_status, client_response, duration_sec, follow_up_required)
+VALUES
+    ("call_20260501_001", "2026-05-01 11:42:15", "client_4412", "DE-HE", "credit_card_offer", "answered",    "interested",     184, true),
+    ("call_20260501_002", "2026-05-01 12:05:33", "client_7823", "FR-75", "loan_offer",        "no_answer",   "no_response",     0,  false),
+    ("call_20260501_003", "2026-05-01 12:18:47", "client_1156", "PL-MZ", "insurance",         "answered",    "not_interested", 67,  false),
+    ("call_20260501_004", "2026-05-01 13:00:01", "client_3309", "ES-MD", "credit_card_offer", "answered",    "callback",       121, true),
+    ("call_20260501_005", "2026-05-01 13:22:55", "client_9001", "IT-LO", "loan_offer",        "busy",        "no_response",     0,  false),
+    ("call_20260501_006", "2026-05-01 14:10:08", "client_5547", "DE-BY", "insurance",         "answered",    "interested",     245, true),
+    ("call_20260501_007", "2026-05-01 14:35:19", "client_2278", "AT-W",  "credit_card_offer", "answered",    "not_interested",  88, false),
+    ("call_20260501_008", "2026-05-01 15:00:44", "client_6634", "CH-ZH", "loan_offer",        "answered",    "interested",     310, true),
+    ("call_20260501_009", "2026-05-01 15:47:22", "client_8821", "FR-13", "insurance",         "no_answer",   "no_response",     0,  false),
+    ("call_20260501_010", "2026-05-01 16:03:59", "client_4477", "PL-DS", "credit_card_offer", "answered",    "callback",       155, true);
+
+COMMIT;

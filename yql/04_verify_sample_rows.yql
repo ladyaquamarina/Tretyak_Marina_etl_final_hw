@@ -1,0 +1,18 @@
+-- ============================================================
+-- Скрипт 4: Просмотр примера данных (первые 20 строк)
+-- ============================================================
+
+SELECT
+    call_id,
+    call_time,
+    client_id,
+    region_code,
+    campaign_type,
+    call_status,
+    client_response,
+    duration_sec,
+    follow_up_required
+FROM `transactions_v2`
+LIMIT 20;
+
+COMMIT;

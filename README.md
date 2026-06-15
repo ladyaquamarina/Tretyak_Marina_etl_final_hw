@@ -1,4 +1,4 @@
-
+# Третьяк Марина Денисовна итоговое дз модуль 4
 ## Работа с Yandex DataTransfer
 
 ---
@@ -32,7 +32,7 @@ etl_final_hw/
 
 ## Шаг 2. Создать сервисный аккаунт
 
-1. **IAM → Сервисные аккаунты -> Создать**
+1. **IAM -> Сервисные аккаунты -> Создать**
 2. Имя: `etl-hw-sa`
 3. Роли: `storage.editor`, `ydb.editor`
 4. Создать и скачать **JSON-ключ**
@@ -124,4 +124,3 @@ CSV уже готов: `transactions_v2.csv` — **320 032 строки, 32 МБ
 | `yql/03_verify_data.yql` | `COUNT(*)` — проверка кол-ва строк |
 | `yql/04_verify_sample_rows.yql` | `SELECT … LIMIT 20` — просмотр данных |
 | `yql/05_verify_stats.yql` | Статистика по `call_status` |
-# Tretyak_Marina_etl_final_hw
